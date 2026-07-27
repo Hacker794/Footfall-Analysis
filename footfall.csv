@@ -1,5 +1,5 @@
 date,day_of_week,temp_c,rained,promo_day,footfall,sales_gbp
-2025-01-01,Wednesday,5.5,0,0,741,2854.88
+2025-01-01,Wednesday,5.5,0,0,741,2854.880
 2025-01-02,Thursday,1.2,1,1,1028,4300.79
 2025-01-03,Fri,7.5,Yes,0,1092,4001.7
 2025-01-04,Saturday,2.9,false,0,1073,3885.53
