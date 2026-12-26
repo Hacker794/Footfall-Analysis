@@ -1,0 +1,8 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+requests
+plotly
+scikit-learn
+ipywidgets
