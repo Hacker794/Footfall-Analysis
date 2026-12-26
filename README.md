@@ -24,10 +24,12 @@ python3 -m pip install -r requirements.txt
 python3 -m jupyter lab fa.ipynb
 ```
 
-Keep `footfall.csv` beside the notebook and run the cells in order. The weather example requests current data from Open-Meteo, so its prediction varies. The model comparison above uses the historical CSV.
+Keep `footfall.csv` beside the notebook. In JupyterLab, choose **Kernel → Restart Kernel and Run All Cells**. The analysis uses the historical CSV. Only the optional **Refresh live weather** button requests current weather data from Open-Meteo.
 
 ## Outputs
 
-The notebook writes a cleaned dataset and charts to the working directory. Open `interactive_footfall_dashboard.html` in a browser after running the notebook to explore the charts. The [notebook](fa.ipynb) also contains the cleaning audit and the model comparison.
+You can read the saved tables and five charts [directly on GitHub](fa.ipynb). The temperature and weekday controls need a running Jupyter kernel.
+
+Running the notebook writes a cleaned dataset and charts to the working directory. Open `interactive_footfall_dashboard.html` in a browser after running the notebook to explore the charts.
 
 The project was completed for Knull Work Experience Programme Day 5: Data Analysis and Visualisation.
